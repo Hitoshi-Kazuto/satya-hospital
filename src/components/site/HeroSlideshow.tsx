@@ -78,7 +78,7 @@ type Slideshow = ReturnType<typeof useHeroSlideshow>;
  */
 export function HeroBackdrop({ state }: { state: Slideshow }) {
   return (
-    <div className="relative h-44 w-full overflow-hidden sm:h-56 md:absolute md:inset-0 md:h-full">
+    <div className="relative h-64 w-full overflow-hidden sm:h-80 md:absolute md:inset-0 md:h-full">
       {SLIDES.map((src, i) =>
         i < state.mounted ? (
           <img
