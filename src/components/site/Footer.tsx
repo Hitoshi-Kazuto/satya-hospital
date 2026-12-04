@@ -25,7 +25,7 @@ function FooterCol({ title, links }: { title: string; links: [string, string][] 
 
 const SOCIALS = [
   { label: "Facebook", href: "https://www.facebook.com/satyahospitals", icon: Facebook },
-  { label: "Instagram", href: "https://www.instagram.com/satyahospital/", icon: Instagram },
+  { label: "Instagram", href: "https://www.instagram.com/satya_hospitals?cnvx=Z2d2bHdhZDZhb3Zu", icon: Instagram },
   {
     label: "YouTube",
     href: "https://www.youtube.com/channel/UC9nJ6i2w2ID3Yb41WvZYFSA",
